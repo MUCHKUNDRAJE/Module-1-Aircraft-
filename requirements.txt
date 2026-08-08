@@ -1,0 +1,10 @@
+streamlit
+langchain-community
+langchain-core
+langchain-huggingface
+langchain-text-splitters
+chromadb
+sentence-transformers
+pypdf
+pdfplumber
+pandas
